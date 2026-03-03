@@ -1,73 +1,33 @@
-# React + TypeScript + Vite
+# 매월 제철 음식과 조리법 웹 서비스
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+이 프로젝트는 매월 제철 음식 정보와 해당 음식을 맛있게 즐길 수 있는 조리법을 제공하는 웹 서비스입니다.
 
-Currently, two official plugins are available:
+## 개발 목표
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+*   실제로 실행되는 웹서비스 페이지 구현
+*   직관적인 사용자 인터페이스
+*   제철 음식 및 조리법 정보 제공
 
-## React Compiler
+## 사용 기술
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+*   **프론트엔드**: React, TypeScript, Vite
+*   **스타일링**: CSS
 
-## Expanding the ESLint configuration
+## 프로젝트 실행 방법
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+프로젝트를 로컬 환경에서 실행하려면 다음 단계를 따르세요:
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+1.  **종속성 설치**: 프로젝트 디렉토리로 이동하여 필요한 Node.js 패키지를 설치합니다.
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+    ```bash
+    cd seasonal-food-service
+    npm install
+    ```
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+2.  **개발 서버 시작**: 개발 서버를 시작하고 웹 서비스를 브라우저에서 확인합니다.
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+    ```bash
+    npm run dev
+    ```
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+    일반적으로 `http://localhost:5173` 또는 유사한 주소로 서비스가 시작됩니다. 브라우저에서 해당 주소로 접속하여 개발된 웹 서비스를 확인할 수 있습니다.
